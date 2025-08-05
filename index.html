@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اپلیکیشن GH</title>
+<style>
+  body { font-family: tahoma, sans-serif; margin:0; padding:0; background:#f5f5f5; }
+  header { background:#333; color:#fff; padding:15px; text-align:center; }
+  nav { background:#444; overflow:auto; white-space:nowrap; }
+  nav a { display:inline-block; color:#fff; padding:10px 15px; text-decoration:none; }
+  nav a:hover { background:#666; }
+  section { padding:15px; }
+  .card { background:#fff; margin:10px 0; padding:15px; border-radius:6px; box-shadow:0 2px 4px rgba(0,0,0,0.1); }
+  .hidden { display:none; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>اپلیکیشن GH</h1>
+  <p>تحلیل، هشدار و اخبار دنیای رمز ارز</p>
+</header>
+
+<nav>
+  <a href="#" onclick="showPage('home')">صفحه اصلی</a>
+  <a href="#" onclick="showPage('alerts')">هشدارها</a>
+  <a href="#" onclick="showPage('signals')">نقاط ورود و خروج</a>
+  <a href="#" onclick="showPage('events')">رویدادهای اقتصادی</a>
+  <a href="#" onclick="showPage('coins')">ارزهای جدید</a>
+</nav>
+
+<section id="home" class="page">
+  <div class="card">
+    <h2>تحلیل بیت‌کوین</h2>
+    <p>قیمت لحظه‌ای بیت‌کوین: <strong>در حال بارگذاری...</strong></p>
+    <p>تحلیل تکنیکال: بازار در وضعیت نوسانی قرار دارد.</p>
+  </div>
+</section>
+
+<section id="alerts" class="page hidden">
+  <div class="card">
+    <h2>هشدارها</h2>
+    <p>🚨 نهنگ‌ها 1200 بیت‌کوین وارد صرافی کردند.</p>
+    <p>🚨 حجم معاملات 30% افزایش یافته است.</p>
+  </div>
+</section>
+
+<section id="signals" class="page hidden">
+  <div class="card">
+    <h2>نقاط ورود و خروج</h2>
+    <p>✅ نقطه ورود مناسب: 26,500 USDT</p>
+    <p>❌ نقطه خروج پیشنهاد شده: 29,000 USDT</p>
+  </div>
+</section>
+
+<section id="events" class="page hidden">
+  <div class="card">
+    <h2>رویدادهای اقتصادی</h2>
+    <ul>
+      <li>انتشار داده‌های تورم - فردا ساعت 18</li>
+      <li>جلسه FOMC - سه‌شنبه آینده</li>
+      <li>سخنرانی پاول - پنجشنبه هفته جاری</li>
+    </ul>
+  </div>
+</section>
+
+<section id="coins" class="page hidden">
+  <div class="card">
+    <h2>ارزهای جدید</h2>
+    <ul>
+      <li>🌟 ARB - توکن جدید آربیتروم</li>
+      <li>🌟 OP - توکن Optimism</li>
+      <li>🌟 PEPE - میم‌کوین ترند هفته</li>
+    </ul>
+  </div>
+</section>
+
+<script>
+function showPage(id) {
+  var pages = document.querySelectorAll('.page');
+  pages.forEach(function(p) { p.classList.add('hidden'); });
+  document.getElementById(id).classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
